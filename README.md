@@ -33,6 +33,4 @@ A simple and interactive command-line tool built with Python that allows you to 
 ```bash
 git clone https://github.com/tausheef/file_Handling_python.git
 cd file_Handling_python
-
-```Run the scripts
 python file_manager.py
